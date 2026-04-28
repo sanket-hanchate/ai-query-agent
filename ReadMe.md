@@ -18,13 +18,13 @@ The system automatically:
 
 ## 🧠 Key Features
 
-✅ Natural Language → SQL Conversion
-✅ FastAPI Backend (high performance)
-✅ SQLite Database Integration
-✅ AI-powered Insight Generation
-✅ Caching System (reduces API calls)
-✅ Error Handling & Fallback Mechanisms
-✅ React (Vite) Frontend Integration
+1. Natural Language → SQL Conversion
+2. FastAPI Backend (high performance)
+3. SQLite Database Integration
+4. AI-powered Insight Generation
+5. Caching System (reduces API calls)
+6. Error Handling & Fallback Mechanisms
+7. React (Vite) Frontend Integration
 
 ---
 
